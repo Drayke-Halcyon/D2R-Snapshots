@@ -2,7 +2,7 @@
 * **Character:** Kaeryd
 * **Class:** Warlock (Level 91)
 * **Mode:** Online Non-Ladder (*Reign of the Warlock*)
-* **Last Updated:** December 11, 2026
+* **Last Updated:** December 11, 2026 (End of Session)
 
 ---
 
@@ -90,16 +90,10 @@
 * **Shimmering Small Charm of Balance:** +3 All Resistances, +5% FHR
 
 ## 7. Stash: Runes, Gems & Uber Materials
-### Key Runes
-* **Ist:** 1
-* **Mal / Um / Pul / Lem:** 0
-* **Fal:** 1
-* **Ko:** 1
-* **Lum:** 2
-* **Io:** 4
-* **Hel:** 3
-* **Dol:** 3
-* **Notable Low Runes:** +2 Ral, +1 Ort, +1 Thul added from recent Countess runs
+### Complete Rune Inventory
+* **High Runes:** **Cham:** 1 | **Ist:** 1 | **Pul:** 1
+* **Mid Runes:** **Fal:** 1 | **Ko:** 1 | **Lum:** 2 | **Io:** 4 | **Hel:** 3 | **Dol:** 3
+* **Low Runes:** **El:** 4 | **Eld:** 2 | **Tir:** 3 | **Nef:** 9 | **Eth:** 7 | **Ith:** 9 | **Tal:** 10 | **Ral:** 8 | **Ort:** 34 | **Thul:** 25 | **Amn:** 17 | **Sol:** 19 | **Shael:** 6
 
 ### Key Gems
 * **Perfect Diamond:** 1 *(plus 3 Flawless Diamonds ready to cube into a 2nd Perfect Diamond)*
@@ -116,7 +110,7 @@
 ## 8. Mercenary & Active Goals
 * **Mercenary Status:** Currently running solo (no merc active); using temporary bound Pit Fiend until re-binding Cursed + Fanaticism Lister.
 * **Uber Merc Gear Planned:** Act 2 Merc with Arioc's Needle, Duress, and Tal Rasha's Horadric Crest.
-* **Goal 1 (Immediate):** Upgrade Skin of the Vipermagi to Wyrmhide (1 Ko + 1 Lem + 1 Perfect Diamond). Currently 1 Lem (or 1 Fal + 1 Ko / 1 Fal + 2 Lum + 1 Io) short of cubing Lem.
-* **Goal 2:** Farm Eldritch, Shenk, Travincal Council, and Hell Countess for mid-runes, gold, and Grand Charms.
+* **Goal 1 (Immediate):** Upgrade Skin of the Vipermagi to Wyrmhide (1 Ko + 1 Lem + 1 Perfect Diamond). Currently 1 Lem (or 1 Fal + 1 Ko / 1 Fal + 2 Lum + 1 Io) short of cubing Lem without breaking Pul/Ist/Cham.
+* **Goal 2:** Farm Mega-Route (Pindle → Eldritch & Shenk → Nihlathak → Travincal → Arcane Sanctuary → Bone Ash → Countess) and Terror Zones for mid-runes, gold, and Grand Charms.
 * **Goal 3:** Gather remaining 2 Keys of Hate & 3 Keys of Destruction, bind Cursed + Fanaticism Lister, and run Uber Tristram.
 * **Goal 4:** Craft Caster Amulets (ilvl 90+ target) and reroll high-ilvl Grand Charms for Chaos/Demon skillers.
